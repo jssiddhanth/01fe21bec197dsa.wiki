@@ -1,1 +1,1 @@
-Welcome to the 01fe21bec197dsa wiki!
+**# Please go to the 'Code' section for the codes**
